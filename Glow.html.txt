@@ -1,0 +1,1719 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ultimate Glow-Up Master Plan</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --rose: #c9847a;
+    --blush: #e8c4b8;
+    --cream: #fdf6f0;
+    --ivory: #f9f1e8;
+    --warm: #d4a574;
+    --deep: #2c1810;
+    --muted: #8b6b5a;
+    --sage: #8fa891;
+    --lavender: #b8a9c9;
+    --gold: #c9a96e;
+    --text: #3d2b1f;
+    --light-text: #7a5c4e;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* ---- HERO ---- */
+  .hero {
+    background: linear-gradient(135deg, #2c1810 0%, #5c2d1e 40%, #8b4a3a 70%, #c9847a 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Ccircle cx='30' cy='30' r='1'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+
+  .hero-tag {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--blush);
+    opacity: 0.8;
+    margin-bottom: 24px;
+  }
+
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(48px, 10vw, 96px);
+    font-weight: 300;
+    color: #fff;
+    line-height: 1.05;
+    letter-spacing: -1px;
+    margin-bottom: 20px;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    color: var(--blush);
+  }
+
+  .hero-sub {
+    font-size: 15px;
+    color: rgba(255,255,255,0.6);
+    max-width: 500px;
+    margin: 0 auto 40px;
+    font-weight: 300;
+  }
+
+  .hero-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 50px;
+  }
+
+  .pill {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: rgba(255,255,255,0.8);
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+  }
+
+  .hero-scroll {
+    font-size: 12px;
+    color: rgba(255,255,255,0.4);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    animation: bounce 2s infinite;
+  }
+
+  @keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(6px); }
+  }
+
+  /* ---- NAV ---- */
+  .toc {
+    background: var(--deep);
+    padding: 30px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    overflow-x: auto;
+  }
+
+  .toc-inner {
+    display: flex;
+    gap: 6px;
+    max-width: 1100px;
+    margin: 0 auto;
+    flex-wrap: nowrap;
+    min-width: max-content;
+  }
+
+  .toc a {
+    color: rgba(255,255,255,0.6);
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 6px 12px;
+    border-radius: 4px;
+    transition: all 0.2s;
+    white-space: nowrap;
+  }
+
+  .toc a:hover { background: rgba(201,132,122,0.3); color: var(--blush); }
+
+  /* ---- MAIN LAYOUT ---- */
+  main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px 20px 80px;
+  }
+
+  /* ---- SECTION CARDS ---- */
+  .section-card {
+    background: #fff;
+    border-radius: 20px;
+    margin: 40px 0;
+    overflow: hidden;
+    box-shadow: 0 4px 30px rgba(44,24,16,0.08);
+    border: 1px solid rgba(201,132,122,0.1);
+  }
+
+  .section-header {
+    padding: 32px 36px 24px;
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    border-bottom: 1px solid rgba(201,132,122,0.12);
+  }
+
+  .section-emoji {
+    font-size: 36px;
+    flex-shrink: 0;
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--ivory);
+    border-radius: 16px;
+  }
+
+  .section-title-block h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    font-weight: 500;
+    color: var(--deep);
+    margin-bottom: 4px;
+  }
+
+  .section-title-block p {
+    font-size: 13px;
+    color: var(--light-text);
+    font-weight: 300;
+  }
+
+  .section-body {
+    padding: 28px 36px;
+  }
+
+  /* ---- SUBSECTIONS ---- */
+  .sub {
+    margin-bottom: 28px;
+  }
+
+  .sub h3 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--rose);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid rgba(201,132,122,0.2);
+  }
+
+  .sub h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 17px;
+    font-weight: 500;
+    color: var(--deep);
+    margin: 14px 0 6px;
+  }
+
+  p { margin-bottom: 10px; font-size: 14.5px; color: var(--text); }
+
+  /* ---- LISTS ---- */
+  ul, ol {
+    padding-left: 0;
+    list-style: none;
+    margin-bottom: 14px;
+  }
+
+  ul li, ol li {
+    font-size: 14px;
+    color: var(--text);
+    padding: 5px 0 5px 22px;
+    position: relative;
+    line-height: 1.6;
+  }
+
+  ul li::before {
+    content: '◆';
+    color: var(--rose);
+    font-size: 7px;
+    position: absolute;
+    left: 4px;
+    top: 9px;
+  }
+
+  ol { counter-reset: li; }
+  ol li { counter-increment: li; }
+  ol li::before {
+    content: counter(li);
+    color: #fff;
+    background: var(--rose);
+    font-size: 10px;
+    font-weight: 600;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    left: 0;
+    top: 7px;
+  }
+
+  li strong { color: var(--deep); font-weight: 500; }
+
+  /* ---- ROUTINE BOXES ---- */
+  .routine-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 14px;
+    margin: 16px 0;
+  }
+
+  .routine-box {
+    background: var(--ivory);
+    border-radius: 14px;
+    padding: 18px;
+    border: 1px solid rgba(201,132,122,0.15);
+  }
+
+  .routine-box .rb-title {
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--rose);
+    font-weight: 500;
+    margin-bottom: 10px;
+  }
+
+  .routine-box ul li { font-size: 13px; }
+
+  /* ---- TIMELINE MILESTONES ---- */
+  .milestones {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 12px;
+    margin: 16px 0;
+  }
+
+  .milestone {
+    border-radius: 14px;
+    padding: 18px 16px;
+    text-align: center;
+  }
+
+  .m-30 { background: linear-gradient(135deg, #f9e8e5, #fdf6f0); border: 1px solid #e8c4b8; }
+  .m-90 { background: linear-gradient(135deg, #e8f0e5, #f6fdf0); border: 1px solid #b8d4bc; }
+  .m-180 { background: linear-gradient(135deg, #e5e8f0, #f0f0fd); border: 1px solid #b8bcd4; }
+  .m-365 { background: linear-gradient(135deg, #f0e5e8, #fdf0f6); border: 1px solid #d4b8c4; }
+
+  .milestone .m-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 6px;
+  }
+
+  .milestone .m-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--deep);
+    margin-bottom: 8px;
+  }
+
+  .milestone ul { margin: 0; }
+  .milestone ul li { font-size: 12px; padding: 3px 0 3px 16px; }
+  .milestone ul li::before { top: 6px; }
+
+  /* ---- TAGS ---- */
+  .tag-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 10px 0;
+  }
+
+  .tag {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+  }
+
+  .tag-quit { background: #fde8e8; color: #c0392b; }
+  .tag-build { background: #e8f5e9; color: #2e7d32; }
+  .tag-product { background: #e8eaf6; color: #3949ab; }
+  .tag-habit { background: #fff3e0; color: #e65100; }
+
+  /* ---- WARNING / TIP BOXES ---- */
+  .tip-box {
+    border-radius: 12px;
+    padding: 14px 18px;
+    margin: 14px 0;
+    font-size: 13.5px;
+    line-height: 1.6;
+  }
+
+  .tip-rose { background: #fef5f4; border-left: 3px solid var(--rose); }
+  .tip-sage { background: #f4faf5; border-left: 3px solid var(--sage); }
+  .tip-gold { background: #fdf8f0; border-left: 3px solid var(--gold); }
+  .tip-lavender { background: #f8f6fc; border-left: 3px solid var(--lavender); }
+
+  .tip-box strong { color: var(--deep); }
+
+  /* ---- CHALLENGE ---- */
+  .challenge-section {
+    background: linear-gradient(135deg, var(--deep) 0%, #5c2d1e 100%);
+    border-radius: 20px;
+    padding: 40px 36px;
+    margin: 40px 0;
+    color: #fff;
+  }
+
+  .challenge-section h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px;
+    font-weight: 300;
+    color: var(--blush);
+    margin-bottom: 8px;
+  }
+
+  .challenge-section p { color: rgba(255,255,255,0.7); margin-bottom: 24px; }
+
+  .week-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+  }
+
+  .week-box {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 12px;
+    padding: 16px;
+  }
+
+  .week-box .wk-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--blush);
+    margin-bottom: 6px;
+  }
+
+  .week-box .wk-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 16px;
+    color: #fff;
+    margin-bottom: 8px;
+  }
+
+  .week-box ul li { font-size: 12px; color: rgba(255,255,255,0.7); }
+  .week-box ul li::before { color: var(--blush); }
+
+  /* ---- CHECKLIST ---- */
+  .checklist-section {
+    background: var(--ivory);
+    border-radius: 20px;
+    padding: 40px 36px;
+    margin: 40px 0;
+    border: 1px solid rgba(201,132,122,0.2);
+  }
+
+  .checklist-section h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    color: var(--deep);
+    margin-bottom: 6px;
+  }
+
+  .checklist-section > p { color: var(--muted); margin-bottom: 28px; }
+
+  .cl-group { margin-bottom: 24px; }
+
+  .cl-group h3 {
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--rose);
+    margin-bottom: 10px;
+    font-weight: 500;
+  }
+
+  .cl-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 6px 0;
+    border-bottom: 1px solid rgba(201,132,122,0.1);
+    cursor: pointer;
+  }
+
+  .cl-item:last-child { border-bottom: none; }
+
+  .cl-check {
+    width: 18px;
+    height: 18px;
+    border-radius: 4px;
+    border: 1.5px solid var(--rose);
+    flex-shrink: 0;
+    margin-top: 2px;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    background: #fff;
+    transition: all 0.2s;
+  }
+
+  .cl-check:checked {
+    background: var(--rose);
+    border-color: var(--rose);
+  }
+
+  .cl-check:checked::after {
+    content: '✓';
+    color: #fff;
+    font-size: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+  }
+
+  .cl-item label { font-size: 13.5px; color: var(--text); cursor: pointer; line-height: 1.5; }
+
+  /* ---- HIGH VALUE SECTION ---- */
+  .hv-section {
+    background: linear-gradient(135deg, #1a0f0a 0%, #3d1f14 100%);
+    border-radius: 20px;
+    padding: 44px 36px;
+    margin: 40px 0;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hv-section::before {
+    content: '"';
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 300px;
+    color: rgba(201,132,122,0.05);
+    position: absolute;
+    top: -60px;
+    left: -20px;
+    line-height: 1;
+    pointer-events: none;
+  }
+
+  .hv-section h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    font-weight: 400;
+    font-style: italic;
+    color: var(--blush);
+    margin-bottom: 6px;
+  }
+
+  .hv-section h3 {
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 28px;
+    font-weight: 400;
+  }
+
+  .hv-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+  }
+
+  .hv-card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(201,132,122,0.2);
+    border-radius: 14px;
+    padding: 20px;
+  }
+
+  .hv-card .hv-icon { font-size: 24px; margin-bottom: 10px; }
+  .hv-card h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 17px;
+    color: #fff;
+    margin-bottom: 8px;
+  }
+
+  .hv-card p { font-size: 13px; color: rgba(255,255,255,0.6); margin-bottom: 0; }
+
+  /* ---- DIVIDER ---- */
+  .divider {
+    text-align: center;
+    margin: 40px 0 20px;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    color: var(--rose);
+    font-size: 22px;
+    opacity: 0.6;
+  }
+
+  /* ---- RESPONSIVE ---- */
+  @media (max-width: 600px) {
+    .section-header { padding: 24px 20px 18px; flex-direction: column; gap: 12px; }
+    .section-body { padding: 20px; }
+    .checklist-section, .challenge-section, .hv-section { padding: 28px 20px; }
+    .hero h1 { font-size: 48px; }
+    .toc-inner { gap: 4px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-tag">Your Complete Transformation Roadmap</div>
+  <h1>The Ultimate<br><em>Glow-Up</em><br>Master Plan</h1>
+  <p class="hero-sub">A complete, realistic, science-backed roadmap to becoming healthier, prettier, mentally stronger, and elegantly confident.</p>
+  <div class="hero-pills">
+    <span class="pill">Hair & Skin</span>
+    <span class="pill">Body & Posture</span>
+    <span class="pill">Mental Health</span>
+    <span class="pill">Discipline</span>
+    <span class="pill">Social Glow-Up</span>
+    <span class="pill">Academics</span>
+    <span class="pill">75-Day Challenge</span>
+    <span class="pill">Daily Routines</span>
+  </div>
+  <div class="hero-scroll">↓ scroll to begin ↓</div>
+</div>
+
+<!-- NAV -->
+<nav class="toc">
+  <div class="toc-inner">
+    <a href="#hair">Hair</a>
+    <a href="#skin">Skin</a>
+    <a href="#face">Face</a>
+    <a href="#body">Body</a>
+    <a href="#posture">Posture</a>
+    <a href="#teeth">Teeth</a>
+    <a href="#room">Room</a>
+    <a href="#mental">Mental</a>
+    <a href="#discipline">Discipline</a>
+    <a href="#social">Social</a>
+    <a href="#academics">Academics</a>
+    <a href="#routines">Routines</a>
+    <a href="#highvalue">High-Value</a>
+    <a href="#challenge">75-Day</a>
+    <a href="#checklist">Checklist</a>
+  </div>
+</nav>
+
+<main>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- HAIR -->
+<!-- ═══════════════════════════════════════ -->
+<div class="section-card" id="hair">
+  <div class="section-header">
+    <div class="section-emoji">💇‍♀️</div>
+    <div class="section-title-block">
+      <h2>Hair Glow-Up</h2>
+      <p>Damaged · Short · Unstyled · Frizzy · Dry</p>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <div class="sub">
+      <h3>Root Causes</h3>
+      <ul>
+        <li><strong>Damage:</strong> Heat styling without protection, chemical treatments, rough towel drying, or poor diet (low protein/iron)</li>
+        <li><strong>Dryness & Frizz:</strong> Moisture loss from hard water, sulfate shampoos, skipping conditioner, humidity disrupting the hair cuticle</li>
+        <li><strong>Slow growth:</strong> Scalp health neglect, high stress cortisol levels, poor nutrition (especially iron, biotin, protein deficiency)</li>
+        <li><strong>Unstyled look:</strong> Not knowing your hair type (wavy vs straight vs coily) and which techniques work for it</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <h3>Step-by-Step Plan</h3>
+      <ol>
+        <li><strong>Identify your hair type</strong> — straight (1), wavy (2), curly (3), coily (4). This changes everything about your routine.</li>
+        <li><strong>Clarify once:</strong> Use a clarifying shampoo one time to strip product buildup. Then switch to a sulfate-free shampoo.</li>
+        <li><strong>Protein + Moisture balance:</strong> Damaged hair needs protein treatments (egg mask, keratin) AND moisture (deep conditioning). Alternate weekly.</li>
+        <li><strong>Scalp care:</strong> Massage scalp 5–10 min daily. Use rosemary oil (proven in studies to rival minoxidil for growth).</li>
+        <li><strong>Heat protection:</strong> NEVER heat style without a heat protectant spray. Reduce heat to 150°C max.</li>
+        <li><strong>Trim strategically:</strong> Even a micro-trim (0.5cm) every 6 weeks removes split ends and helps hair look thicker and healthier.</li>
+        <li><strong>Learn 3 easy styles</strong> for short hair: sleek bun/half-up, curtain bangs styling, and a simple blowout method.</li>
+      </ol>
+    </div>
+
+    <div class="sub">
+      <h3>Weekly Hair Routine</h3>
+      <div class="routine-grid">
+        <div class="routine-box">
+          <div class="rb-title">Wash Days (2–3x/week)</div>
+          <ul>
+            <li>Scalp massage with oil 30 min before</li>
+            <li>Sulfate-free shampoo (scalp only)</li>
+            <li>Conditioner (mid-lengths to ends)</li>
+            <li>Cold rinse to seal cuticle</li>
+            <li>Microfiber towel, don't rub</li>
+          </ul>
+        </div>
+        <div class="routine-box">
+          <div class="rb-title">Non-Wash Days</div>
+          <ul>
+            <li>Silk pillowcase to reduce breakage</li>
+            <li>Light hair oil on dry ends</li>
+            <li>Satin scrunchie (no elastic)</li>
+            <li>Brush gently with wide-tooth comb</li>
+          </ul>
+        </div>
+        <div class="routine-box">
+          <div class="rb-title">Weekly Treatment</div>
+          <ul>
+            <li>DIY mask: egg + olive oil OR yogurt + honey</li>
+            <li>Leave 20–30 min, rinse with cool water</li>
+            <li>Alternate: protein mask one week, deep conditioner next</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="sub">
+      <h3>Products Needed</h3>
+      <div class="tag-row">
+        <span class="tag tag-product">Sulfate-free shampoo</span>
+        <span class="tag tag-product">Rosemary oil</span>
+        <span class="tag tag-product">Deep conditioner</span>
+        <span class="tag tag-product">Heat protectant spray</span>
+        <span class="tag tag-product">Microfiber towel</span>
+        <span class="tag tag-product">Silk/satin pillowcase</span>
+        <span class="tag tag-product">Wide-tooth comb</span>
+        <span class="tag tag-product">Satin scrunchies</span>
+      </div>
+    </div>
+
+    <div class="sub">
+      <h3>Nutrition for Hair Growth</h3>
+      <ul>
+        <li><strong>Protein:</strong> Eggs, dal, paneer, chicken — hair is made of keratin (protein)</li>
+        <li><strong>Iron:</strong> Spinach, beetroot, jaggery — iron deficiency = hair fall</li>
+        <li><strong>Biotin:</strong> Nuts, seeds, sweet potato</li>
+        <li><strong>Omega-3:</strong> Flaxseeds, walnuts, fish</li>
+        <li><strong>Water:</strong> Minimum 2.5 litres/day — dehydration causes dull, dry hair</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <h3>Habits to Quit / Build</h3>
+      <div class="tag-row">
+        <span class="tag tag-quit">❌ Rubbing hair with towel</span>
+        <span class="tag tag-quit">❌ Tight ponytails daily</span>
+        <span class="tag tag-quit">❌ Sleeping with wet hair</span>
+        <span class="tag tag-quit">❌ Hot water washes</span>
+        <span class="tag tag-quit">❌ Skipping conditioner</span>
+      </div>
+      <div class="tag-row">
+        <span class="tag tag-build">✅ Scalp massage daily</span>
+        <span class="tag tag-build">✅ Silk pillowcase</span>
+        <span class="tag tag-build">✅ Weekly deep conditioning</span>
+        <span class="tag tag-build">✅ Cold rinse every wash</span>
+      </div>
+    </div>
+
+    <div class="sub">
+      <h3>Glow-Up Milestones</h3>
+      <div class="milestones">
+        <div class="milestone m-30"><div class="m-label">30 Days</div><div class="m-title">Foundation</div><ul><li>Less frizz & breakage</li><li>Shinier appearance</li><li>Scalp healthier</li></ul></div>
+        <div class="milestone m-90"><div class="m-label">3 Months</div><div class="m-title">Visible Growth</div><ul><li>1–1.5 inch new growth</li><li>Texture improved</li><li>Learned 3 styles</li></ul></div>
+        <div class="milestone m-180"><div class="m-label">6 Months</div><div class="m-title">Transformation</div><ul><li>Noticeably longer</li><li>Healthy & manageable</li><li>Signature hair look</li></ul></div>
+        <div class="milestone m-365"><div class="m-label">1 Year</div><div class="m-title">Dream Hair</div><ul><li>5–6 inches new growth</li><li>Fully styled daily</li><li>People notice the change</li></ul></div>
+      </div>
+    </div>
+
+    <div class="tip-box tip-rose">
+      <strong>Emergency Fix (bad hair day):</strong> Dampen hair lightly, apply leave-in conditioner, slick back into a sleek low bun with a silk scarf or headband. Instant elegant look, zero effort.
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- SKIN -->
+<!-- ═══════════════════════════════════════ -->
+<div class="section-card" id="skin">
+  <div class="section-header">
+    <div class="section-emoji">✨</div>
+    <div class="section-title-block">
+      <h2>Skin Glow-Up</h2>
+      <p>Acne · Uneven Texture · Dull Skin</p>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <div class="sub">
+      <h3>Root Causes</h3>
+      <ul>
+        <li><strong>Acne:</strong> Excess sebum, bacteria (C. acnes), clogged pores — triggered by sugar, dairy, stress hormones, dirty pillowcases, touching face</li>
+        <li><strong>Uneven texture:</strong> Dead skin cell buildup, post-acne marks, not exfoliating properly</li>
+        <li><strong>Dull skin:</strong> Dehydration, poor sleep, no antioxidants in diet, no SPF (sun damage dulls skin fast)</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <h3>The Golden Skincare Rule</h3>
+      <p>You need only 4 steps. More products = more confusion + more breakouts. Simplicity wins.</p>
+      <div class="routine-grid">
+        <div class="routine-box">
+          <div class="rb-title">Morning Routine</div>
+          <ul>
+            <li>Gentle cleanser (no scrub)</li>
+            <li>Niacinamide serum (reduces acne + dark spots)</li>
+            <li>Moisturizer (even if oily skin!)</li>
+            <li>SPF 30–50 (most important step)</li>
+          </ul>
+        </div>
+        <div class="routine-box">
+          <div class="rb-title">Night Routine</div>
+          <ul>
+            <li>Double cleanse if wearing SPF</li>
+            <li>Salicylic acid (2–3x/week for acne)</li>
+            <li>Moisturizer + Vaseline on top (glass skin trick)</li>
+            <li>Sleep 7–8 hours — skin repairs at night</li>
+          </ul>
+        </div>
+        <div class="routine-box">
+          <div class="rb-title">Weekly</div>
+          <ul>
+            <li>Exfoliate with BHA/AHA (not physical scrub)</li>
+            <li>Face mask (clay for oily, sheet for dry)</li>
+            <li>Change pillowcase (bacteria accumulates)</li>
+            <li>Clean phone screen (huge acne trigger!)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="sub">
+      <h3>Acne Action Plan</h3>
+      <ol>
+        <li>Stop touching your face — your hands carry oil and bacteria that directly cause breakouts</li>
+        <li>Use a gentle, non-comedogenic cleanser (not soap, not face wash with SLS)</li>
+        <li>Introduce niacinamide 10% — reduces redness, sebum, dark marks (safe for beginners)</li>
+        <li>Add salicylic acid 2% — penetrates pores, dissolves clog (use only at night, 3x/week max)</li>
+        <li>Never pop pimples — it causes PIH (dark spots that last months)</li>
+        <li>Change diet: reduce sugar, dairy, processed food — insulin spikes trigger acne hormones</li>
+        <li>Drink 2.5–3L water minimum</li>
+      </ol>
+    </div>
+
+    <div class="sub">
+      <h3>Glow Diet for Skin</h3>
+      <ul>
+        <li><strong>Add:</strong> Tomatoes (lycopene), carrots (beta-carotene), turmeric milk, green tea, berries, cucumber</li>
+        <li><strong>Reduce:</strong> Dairy, sugar, junk food, fried items</li>
+        <li><strong>Key fact:</strong> Vitamin C (amla, lemon) promotes collagen = plumper, brighter skin naturally</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <h3>Glow-Up Milestones</h3>
+      <div class="milestones">
+        <div class="milestone m-30"><div class="m-label">30 Days</div><div class="m-title">Calmer Skin</div><ul><li>Less new breakouts</li><li>Skin feels hydrated</li><li>Routine established</li></ul></div>
+        <div class="milestone m-90"><div class="m-label">3 Months</div><div class="m-title">Clear Skin</div><ul><li>Texture noticeably smoother</li><li>Dark spots fading</li><li>Natural glow visible</li></ul></div>
+        <div class="milestone m-180"><div class="m-label">6 Months</div><div class="m-title">Glass Skin</div><ul><li>Even, lit-from-within look</li><li>Rare breakouts only</li><li>People comment on skin</li></ul></div>
+        <div class="milestone m-365"><div class="m-label">1 Year</div><div class="m-title">Radiant</div><ul><li>Confident bare-faced</li><li>Skin goals achieved</li><li>Skincare is effortless</li></ul></div>
+      </div>
+    </div>
+
+    <div class="tip-box tip-sage">
+      <strong>Emergency Fix (skin flare-up):</strong> Ice cube in a cloth, press gently on pimple for 2 min. Reduces swelling immediately. Apply thin layer of Vaseline over moisturizer. Do NOT try new products on bad skin days.
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- FACE -->
+<!-- ═══════════════════════════════════════ -->
+<div class="section-card" id="face">
+  <div class="section-header">
+    <div class="section-emoji">🌸</div>
+    <div class="section-title-block">
+      <h2>Face & Feminine Appearance</h2>
+      <p>Chubby/Puffy · Facial Harmony · Natural Femininity</p>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <div class="sub">
+      <h3>Root Causes of Facial Puffiness</h3>
+      <ul>
+        <li><strong>Water retention:</strong> High sodium diet, poor sleep, alcohol, dehydration (paradoxically, not drinking enough water causes the body to retain it)</li>
+        <li><strong>Inflammation:</strong> Sugar, dairy, poor gut health</li>
+        <li><strong>Lymphatic stagnation:</strong> Not moving enough, sleeping on stomach</li>
+        <li><strong>Hormonal:</strong> Normal during cycle — peaks before period</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <h3>De-Puffing Action Plan</h3>
+      <ol>
+        <li><strong>Reduce sodium:</strong> Avoid chips, packaged food, soy sauce — they pull water into your face</li>
+        <li><strong>Cold water on face every morning</strong> — constricts blood vessels, reduces puffiness immediately</li>
+        <li><strong>Gua sha or face massage:</strong> 5–10 min daily, upward + outward strokes, drains lymph fluid (this genuinely works when done consistently)</li>
+        <li><strong>Sleep on your back</strong> — stomach sleeping causes fluid to pool in face</li>
+        <li><strong>Chew harder foods:</strong> Carrots, apples, celery — exercises jaw muscles, naturally defines face over time</li>
+        <li><strong>Mewing:</strong> Tongue posture on roof of mouth + lips closed — strengthens jaw and improves facial structure over months (supported by some orthodontic evidence)</li>
+        <li><strong>Lose overall body fat:</strong> You can't spot-reduce the face, but losing even 2–3kg often dramatically changes facial structure</li>
+      </ol>
+    </div>
+
+    <div class="sub">
+      <h3>Natural Feminine Enhancement</h3>
+      <ul>
+        <li><strong>Eyebrows:</strong> Well-shaped brows frame the face more than any makeup. Learn to groom them to suit your face shape.</li>
+        <li><strong>Eyelashes:</strong> Castor oil on lashes nightly — longer, thicker lashes in 4–6 weeks</li>
+        <li><strong>Lip care:</strong> Hydrated, smooth lips = naturally feminine. Sugar scrub weekly + Vaseline daily.</li>
+        <li><strong>Skin luminosity:</strong> Glowing skin = most feminine, attractive feature you can have — more than any feature individually</li>
+        <li><strong>Posture + expression:</strong> Relaxed jaw, soft eyes, gentle smile at rest — the most naturally beautiful expression</li>
+      </ul>
+    </div>
+
+    <div class="tip-box tip-lavender">
+      <strong>Science note:</strong> Studies show facial attractiveness is most influenced by skin quality, symmetry, and expression — not specific features. Focus on glow, health, and approachable expression over trying to change your features.
+    </div>
+
+    <div class="sub">
+      <h3>Glow-Up Milestones</h3>
+      <div class="milestones">
+        <div class="milestone m-30"><div class="m-label">30 Days</div><div class="m-title">Depuffed</div><ul><li>Morning puffiness gone</li><li>Better skin texture</li><li>Gua sha habit formed</li></ul></div>
+        <div class="milestone m-90"><div class="m-label">3 Months</div><div class="m-title">Defined</div><ul><li>Jawline more visible</li><li>Face looks slimmer</li><li>Brows shaped perfectly</li></ul></div>
+        <div class="milestone m-180"><div class="m-label">6 Months</div><div class="m-title">Harmonious</div><ul><li>Clear facial structure</li><li>Natural glow daily</li><li>Feminine features enhanced</li></ul></div>
+        <div class="milestone m-365"><div class="m-label">1 Year</div><div class="m-title">Radiant</div><ul><li>Dream face achieved</li><li>Zero puffiness</li><li>Glowing & defined</li></ul></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- BODY -->
+<!-- ═══════════════════════════════════════ -->
+<div class="section-card" id="body">
+  <div class="section-header">
+    <div class="section-emoji">💪</div>
+    <div class="section-title-block">
+      <h2>Body & Strength</h2>
+      <p>Too Skinny · Weak-Looking · Low Strength/Stamina</p>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <div class="sub">
+      <h3>Root Causes</h3>
+      <ul>
+        <li>Low caloric intake — not eating enough to support muscle growth</li>
+        <li>No resistance training — cardio alone does not build shape</li>
+        <li>Poor protein intake — body can't build muscle without adequate protein (~1.2–1.6g per kg body weight)</li>
+        <li>Sedentary lifestyle — low NEAT (non-exercise activity thermogenesis)</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <h3>Workout Plan for Feminine Strength</h3>
+      <p>Goal: Lean, toned, feminine physique — not bulky. Resistance training 3–4x/week + daily movement.</p>
+      <div class="routine-grid">
+        <div class="routine-box">
+          <div class="rb-title">Day 1 — Lower Body</div>
+          <ul>
+            <li>Squats: 3×15</li>
+            <li>Glute bridges: 3×20</li>
+            <li>Reverse lunges: 3×12/leg</li>
+            <li>Calf raises: 3×20</li>
+            <li>Side lying abductions: 3×15</li>
+          </ul>
+        </div>
+        <div class="routine-box">
+          <div class="rb-title">Day 2 — Upper Body</div>
+          <ul>
+            <li>Push-ups (modified OK): 3×10</li>
+            <li>Dumbbell rows: 3×12</li>
+            <li>Shoulder press: 3×12</li>
+            <li>Bicep curls: 3×15</li>
+            <li>Tricep dips: 3×12</li>
+          </ul>
+        </div>
+        <div class="routine-box">
+          <div class="rb-title">Day 3 — Core & Full Body</div>
+          <ul>
+            <li>Plank: 3×30 sec</li>
+            <li>Dead bug: 3×10</li>
+            <li>Mountain climbers: 3×20</li>
+            <li>Burpees: 3×8</li>
+            <li>Russian twists: 3×20</li>
+          </ul>
+        </div>
+        <div class="routine-box">
+          <div class="rb-title">Daily (Every Day)</div>
+          <ul>
+            <li>8,000–10,000 steps</li>
+            <li>10 min stretch morning</li>
+            <li>Take stairs always</li>
+            <li>Dance/Zumba optional</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="sub">
+      <h3>Nutrition to Build Shape</h3>
+      <ul>
+        <li><strong>Eat MORE:</strong> If you're skinny and want shape, you need to eat at a slight caloric surplus (200–300 calories more than maintenance)</li>
+        <li><strong>Protein priority:</strong> Eggs, paneer, lentils, chicken, greek yogurt, soy — aim 70–90g protein/day</li>
+        <li><strong>Healthy carbs:</strong> Rice, oats, banana, sweet potato — fuel for workouts</li>
+        <li><strong>Healthy fats:</strong> Nuts, ghee, avocado — hormonal health and feminine curves</li>
+        <li><strong>Pre-workout:</strong> Banana + handful of nuts 30 min before</li>
+        <li><strong>Post-workout:</strong> Protein-rich meal within 1 hour</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <h3>Glow-Up Milestones</h3>
+      <div class="milestones">
+        <div class="milestone m-30"><div class="m-label">30 Days</div><div class="m-title">Active</div><ul><li>Workout habit formed</li><li>Strength increasing</li><li>More energy daily</li></ul></div>
+        <div class="milestone m-90"><div class="m-label">3 Months</div><div class="m-title">Toned</div><ul><li>Visible muscle definition</li><li>Clothes fit differently</li><li>Stamina greatly improved</li></ul></div>
+        <div class="milestone m-180"><div class="m-label">6 Months</div><div class="m-title">Shaped</div><ul><li>Body composition changed</li><li>Curves more defined</li><li>Strength doubled</li></ul></div>
+        <div class="milestone m-365"><div class="m-label">1 Year</div><div class="m-title">Transformed</div><ul><li>Dream body achieved</li><li>Physically strong & healthy</li><li>Fitness is a lifestyle</li></ul></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- POSTURE -->
+<!-- ═══════════════════════════════════════ -->
+<div class="section-card" id="posture">
+  <div class="section-header">
+    <div class="section-emoji">🪷</div>
+    <div class="section-title-block">
+      <h2>Posture & Elegant Presence</h2>
+      <p>Bad Posture → Elegant, Confident Carriage</p>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <div class="sub">
+      <h3>Root Causes of Bad Posture</h3>
+      <ul>
+        <li>Hours on phone/laptop with forward head position ("text neck")</li>
+        <li>Weak core and back muscles — posture is a strength issue, not just a habit</li>
+        <li>Low confidence — slouching is literally your body making itself smaller</li>
+        <li>No body awareness — most people don't know what correct posture feels like</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <h3>Posture Correction Plan</h3>
+      <ol>
+        <li><strong>Awareness first:</strong> Set a phone alarm every 2 hours that says "check posture." Do this for 30 days straight.</li>
+        <li><strong>Chin tuck exercise:</strong> Gently pull chin back (not down), hold 5 sec, repeat 10x — corrects forward head immediately</li>
+        <li><strong>Wall angels:</strong> Stand against wall, slide arms up/down — 3×10 daily. Opens chest, fixes rounded shoulders.</li>
+        <li><strong>Strengthen your core:</strong> Dead bug and plank daily. A strong core is the foundation of good posture.</li>
+        <li><strong>Hip flexor stretch:</strong> If you sit a lot, hip flexors tighten and tilt pelvis forward — stretch these daily</li>
+        <li><strong>Walking posture drill:</strong> Stack books on your head and walk. Dramatic but actually works for body awareness.</li>
+      </ol>
+    </div>
+
+    <div class="sub">
+      <h3>The Elegant Posture Formula</h3>
+      <ul>
+        <li>Feet hip-width apart, weight even on both feet</li>
+        <li>Knees soft, not locked</li>
+        <li>Core gently engaged (not sucked in hard)</li>
+        <li>Shoulders back and DOWN (not up near ears)</li>
+        <li>Chest slightly lifted, not puffed</li>
+        <li>Chin parallel to floor (not tilted down at phone)</li>
+        <li>Eyes forward, expression relaxed and open</li>
+      </ul>
+      <div class="tip-box tip-gold">
+        <strong>Elegant movement:</strong> Walk with intention, not speed. Slow down your movements by 20%. Elegant women never rush or fidget. This single change transforms how others perceive you.
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- TEETH -->
+<!-- ═══════════════════════════════════════ -->
+<div class="section-card" id="teeth">
+  <div class="section-header">
+    <div class="section-emoji">🦷</div>
+    <div class="section-title-block">
+      <h2>Teeth & Smile</h2>
+      <p>Stains · Weak Appearance · Cleaner Smile</p>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <div class="sub">
+      <h3>Root Causes</h3>
+      <ul>
+        <li>Plaque buildup from inconsistent brushing technique</li>
+        <li>Black spots = usually tartar, cavities, or staining from tea/coffee — see a dentist</li>
+        <li>Surface stains from tea, coffee, turmeric, dark foods</li>
+        <li>Mouth breathing causes dry mouth, which accelerates yellowing and bacteria</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <h3>Teeth Improvement Plan</h3>
+      <ol>
+        <li><strong>First: Dentist visit</strong> — get a professional cleaning (scaling). Black spots need to be assessed by a dentist; don't try to treat them yourself.</li>
+        <li><strong>Brushing technique:</strong> 2 min, 45° angle to gums, small circular motions. Electric toothbrush preferred.</li>
+        <li><strong>Floss daily</strong> — most people skip this. Flossing removes what brushing can't — reduces plaque and gum disease.</li>
+        <li><strong>Oil pulling:</strong> 10–15 min coconut oil swishing in morning — traditional practice, reduces bacteria significantly</li>
+        <li><strong>Whitening toothpaste:</strong> Use a toothpaste with baking soda or hydrogen peroxide (gentle whitening)</li>
+        <li><strong>Avoid:</strong> Tea/coffee immediately before sleep, dark sodas, tobacco</li>
+        <li><strong>After eating:</strong> Rinse mouth with water to neutralize acids</li>
+      </ol>
+    </div>
+
+    <div class="tip-box tip-rose">
+      <strong>Important:</strong> Do NOT use baking soda directly on teeth daily — it's abrasive and damages enamel over time. Black spots require a dentist. Don't delay this.
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- ROOM -->
+<!-- ═══════════════════════════════════════ -->
+<div class="section-card" id="room">
+  <div class="section-header">
+    <div class="section-emoji">🏠</div>
+    <div class="section-title-block">
+      <h2>Room & Environment</h2>
+      <p>Messy · Disorganized · Mood & Productivity Impact</p>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <div class="sub">
+      <h3>Why Your Environment Matters</h3>
+      <p>Your external environment directly mirrors and shapes your internal state. A messy room creates a messy mind — this is backed by psychology research. Cortisol levels are measurably higher in cluttered spaces.</p>
+    </div>
+
+    <div class="sub">
+      <h3>The Room Reset Plan</h3>
+      <ol>
+        <li><strong>The 30-minute purge:</strong> Set a timer, grab a trash bag, and throw away everything that has no purpose. No overthinking — if you haven't touched it in 3 months, it goes.</li>
+        <li><strong>Assign everything a home:</strong> Every object needs a designated place. If it doesn't have one, it will never be put away.</li>
+        <li><strong>The 1-minute rule:</strong> If something takes less than 1 minute to put away, do it immediately. This prevents 90% of mess.</li>
+        <li><strong>Morning bed-make:</strong> Making your bed takes 2 minutes and psychologically signals "I am a person who has their life together." It sets the tone for the day.</li>
+        <li><strong>Study space:</strong> Keep desk clear. Only what you need for the current task on the desk. Phone in another room while studying.</li>
+        <li><strong>Aesthetic upgrade:</strong> One small plant, one candle, one photo you love. Your environment should feel like a place you want to be in.</li>
+      </ol>
+    </div>
+
+    <div class="sub">
+      <h3>Daily Room Habits (5 min total)</h3>
+      <ul>
+        <li>Morning: Make bed immediately upon waking</li>
+        <li>After getting ready: Put everything back in its place</li>
+        <li>Night: 5-min reset — clear surfaces, set out tomorrow's things</li>
+        <li>Weekly: 20-min deep clean (vacuum/sweep, wipe surfaces, organize drawer)</li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- MENTAL -->
+<!-- ═══════════════════════════════════════ -->
+<div class="section-card" id="mental">
+  <div class="section-header">
+    <div class="section-emoji">🧠</div>
+    <div class="section-title-block">
+      <h2>Mental & Emotional Glow-Up</h2>
+      <p>Anxiety · Insecurity · Overthinking · Validation-Seeking · Emotional Sensitivity</p>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <div class="sub">
+      <h3>Understanding Anxious Attachment</h3>
+      <p>Anxious attachment develops when love felt inconsistent or conditional in childhood or past relationships. Your nervous system learned "I need to monitor and seek reassurance to feel safe." This is NOT a character flaw — it's a learned survival strategy. It CAN be rewired.</p>
+      <ul>
+        <li>You fear rejection because your brain has linked abandonment to danger</li>
+        <li>You seek validation because you haven't yet built a stable internal identity</li>
+        <li>You overthink because your nervous system is scanning for threat constantly</li>
+        <li>You cry easily because you're emotionally perceptive — this is also a gift</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <h3>How to Stop Seeking Validation</h3>
+      <ol>
+        <li><strong>Build a self-validation practice:</strong> Every night, write 3 things you did well today — only things YOU decide, not what others said. Do this for 60 days. You're training yourself to be your own authority.</li>
+        <li><strong>The 24-hour rule:</strong> Before making a decision based on what others might think, wait 24 hours and ask only what YOU want.</li>
+        <li><strong>Notice the pattern:</strong> When you post something and immediately check likes, or send a message and wait anxiously — that's validation-seeking. Name it out loud when it happens. Awareness is step 1.</li>
+        <li><strong>Social media audit:</strong> If a platform makes you compare yourself or seek external approval, limit it to 30 min/day. Apps like Screen Time or Digital Wellbeing make this trackable.</li>
+        <li><strong>Be your own best friend:</strong> When you do something you're proud of, celebrate it privately first. Reduce the urgency to immediately share it for validation.</li>
+      </ol>
+    </div>
+
+    <div class="sub">
+      <h3>Overthinking Control System</h3>
+      <ol>
+        <li><strong>The 5-5-5 rule:</strong> Will this matter in 5 days? 5 months? 5 years? Most things won't. This immediately reduces urgency.</li>
+        <li><strong>Journaling for anxious thoughts:</strong> Write the thought down, then write "the most realistic outcome" — not the worst case your brain imagines.</li>
+        <li><strong>Action is the antidote to anxiety:</strong> When you're spiraling, do one small physical thing — drink water, step outside, do 10 jumping jacks. It interrupts the loop.</li>
+        <li><strong>Schedule worry time:</strong> Allow yourself 15 minutes at 7 PM to worry about everything. Outside that window, redirect yourself. This sounds silly — research shows it works.</li>
+        <li><strong>Cognitive defusion:</strong> Instead of "I am so ugly," say "I notice I'm having the thought that I am ugly." Creating distance from thoughts reduces their power.</li>
+      </ol>
+    </div>
+
+    <div class="sub">
+      <h3>Building Emotional Stability</h3>
+      <ul>
+        <li><strong>Feel → Name → Choose:</strong> When an emotion rises, feel it without acting on it, name it ("I'm feeling rejection right now"), then choose your response. This is emotional maturity.</li>
+        <li><strong>Crying is not weakness</strong> — it's a nervous system regulation tool. What you're building is the ability to choose WHEN you respond, not suppress your feelings.</li>
+        <li><strong>Regulate your nervous system:</strong> Cold water on your wrists/face, box breathing (inhale 4 counts, hold 4, exhale 4, hold 4), slow walking — these physiologically calm anxiety.</li>
+        <li><strong>Build emotional independence:</strong> Have at least one hobby, one goal, and one daily practice that is ENTIRELY your own and doesn't depend on anyone else.</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <h3>Building Self-Respect</h3>
+      <ul>
+        <li>Self-respect is built through keeping promises to yourself. Start small: "I will go to sleep by 11 PM tonight." Keep it. Repeat.</li>
+        <li>Set one boundary per week. Start with small ones ("I won't reply to messages past 10 PM"). Enforcing boundaries is self-respect in action.</li>
+        <li>Stop apologizing for your opinions, your feelings, and your existence. Practice saying "I think..." and "I feel..." without adding "sorry."</li>
+        <li>Let people's opinions of you be their business, not your crisis.</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <h3>Mental Rewiring Habits</h3>
+      <div class="tag-row">
+        <span class="tag tag-quit">❌ Ruminating in bed</span>
+        <span class="tag tag-quit">❌ Seeking reassurance constantly</span>
+        <span class="tag tag-quit">❌ People-pleasing at your expense</span>
+        <span class="tag tag-quit">❌ Doom-scrolling social media</span>
+      </div>
+      <div class="tag-row">
+        <span class="tag tag-build">✅ Journaling nightly (5 min)</span>
+        <span class="tag tag-build">✅ Daily self-praise (3 wins)</span>
+        <span class="tag tag-build">✅ Meditation (10 min/day)</span>
+        <span class="tag tag-build">✅ Reading 20 min/day</span>
+        <span class="tag tag-build">✅ One boundary per week</span>
+      </div>
+    </div>
+
+    <div class="tip-box tip-lavender">
+      <strong>Emergency Fix (emotional spiral):</strong> 1) Name the emotion out loud. 2) Drink cold water. 3) Do 10 slow breaths. 4) Write one sentence: "I am safe right now." 5) Do something physical for 5 minutes. You'll feel 60% better. Wait 20 minutes before responding to whoever triggered it.
+    </div>
+
+    <div class="sub">
+      <h3>Glow-Up Milestones</h3>
+      <div class="milestones">
+        <div class="milestone m-30"><div class="m-label">30 Days</div><div class="m-title">Aware</div><ul><li>Recognize thought patterns</li><li>Journaling consistently</li><li>First boundaries set</li></ul></div>
+        <div class="milestone m-90"><div class="m-label">3 Months</div><div class="m-title">Grounded</div><ul><li>Overthinking reduced 50%</li><li>Less validation-seeking</li><li>Calmer in conflict</li></ul></div>
+        <div class="milestone m-180"><div class="m-label">6 Months</div><div class="m-title">Secure</div><ul><li>Emotional regulation strong</li><li>Self-worth internal</li><li>Fear of rejection fading</li></ul></div>
+        <div class="milestone m-365"><div class="m-label">1 Year</div><div class="m-title">Secure Attachment</div><ul><li>Emotionally independent</li><li>Confident in relationships</li><li>Mentally mature</li></ul></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- DISCIPLINE -->
+<!-- ═══════════════════════════════════════ -->
+<div class="section-card" id="discipline">
+  <div class="section-header">
+    <div class="section-emoji">⚡</div>
+    <div class="section-title-block">
+      <h2>Discipline & Lifestyle</h2>
+      <p>Inconsistency · Procrastination · Phone Addiction · Sleep Issues</p>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <div class="sub">
+      <h3>The Truth About Discipline</h3>
+      <p>Discipline is not willpower. Willpower depletes. Discipline is a system — it's about removing friction for good habits and adding friction for bad ones. Motivation is a feeling. Systems are structures that work even when motivation is zero.</p>
+    </div>
+
+    <div class="sub">
+      <h3>Phone Addiction — Social Media Detox Plan</h3>
+      <ol>
+        <li><strong>Track before you fix:</strong> Check your Screen Time. Be honest. Most people are at 6–8 hours. This is your baseline.</li>
+        <li><strong>Phone-free morning:</strong> No phone for the first 60 minutes after waking. This single change dramatically improves mood, focus, and morning productivity.</li>
+        <li><strong>App limits:</strong> Set 30-minute limits on Instagram, YouTube, etc. through Screen Time settings. Use a PIN you won't remember easily.</li>
+        <li><strong>Charging outside the room:</strong> Charge your phone outside your bedroom at night. Buy an alarm clock. Non-negotiable for sleep quality.</li>
+        <li><strong>Gray-scale your phone:</strong> Color images are dopamine triggers. Gray-scale reduces mindless scrolling by 30%+.</li>
+        <li><strong>Replace the scroll:</strong> Every time you reach for your phone, do one thing from a "replacement list": stretch, drink water, journal one line, step outside.</li>
+        <li><strong>Weekly digital detox:</strong> One day per week (preferably Sunday) with a 4-hour no-phone window.</li>
+      </ol>
+    </div>
+
+    <div class="sub">
+      <h3>Sleep Transformation</h3>
+      <ul>
+        <li><strong>Target:</strong> 10:30 PM in bed, 11 PM asleep, 6:30 AM wake-up. Minimum 7.5 hours.</li>
+        <li>No screen at least 45 minutes before sleep — blue light suppresses melatonin (your sleep hormone)</li>
+        <li>Sleep in a cool, dark room. Body temperature needs to drop to initiate sleep.</li>
+        <li>Consistent wake time is MORE important than consistent bedtime — your circadian rhythm anchors to wake time</li>
+        <li><strong>Sleep hygiene ritual:</strong> Same order every night (skincare → journal → read → sleep) trains your brain to associate the sequence with sleep</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <h3>Procrastination — The Real Fix</h3>
+      <ul>
+        <li><strong>Procrastination is emotional avoidance</strong> — you avoid the task because it's associated with anxiety, boredom, self-doubt, or fear of failure</li>
+        <li><strong>The 2-minute rule:</strong> If the task takes less than 2 minutes, do it immediately. If it takes more, start for just 2 minutes. Starting is the hardest part.</li>
+        <li><strong>Implementation intentions:</strong> Instead of "I'll study later," say "I will study at 5 PM at my desk for 45 minutes." Specific time + place + duration = 3x more likely to happen.</li>
+        <li><strong>Reward immediately:</strong> After completing a task, do something you enjoy for 10–15 minutes. This trains your brain to associate work with reward.</li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- SOCIAL -->
+<!-- ═══════════════════════════════════════ -->
+<div class="section-card" id="social">
+  <div class="section-header">
+    <div class="section-emoji">🌹</div>
+    <div class="section-title-block">
+      <h2>Social Glow-Up</h2>
+      <p>Awkwardness · Magnetic Feminine Energy · Body Language · Elegant Presence</p>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <div class="sub">
+      <h3>Confidence Building Exercises</h3>
+      <ol>
+        <li><strong>Eye contact practice:</strong> Hold eye contact for 3 full seconds in conversation before looking away. Practice in the mirror first. This single change makes you appear 10x more confident.</li>
+        <li><strong>Voice work:</strong> Record your voice reading something aloud. Notice if you speak too fast, too quietly, or uptalk (rising tone at end of sentences). Slow down by 20%. Speak from your diaphragm.</li>
+        <li><strong>The pause:</strong> Learn to be comfortable with 2-second pauses in conversation. Rushing to fill silence signals nervousness. Pausing signals confidence and thoughtfulness.</li>
+        <li><strong>Mirror talk:</strong> 2 minutes every morning, look yourself in the eye and say one affirmation aloud. Not silently — aloud. "I am enough. I belong in every room I enter."</li>
+        <li><strong>1 social challenge/week:</strong> Start a conversation with someone new, order confidently, speak up in class. Small acts of courage compound into real confidence.</li>
+      </ol>
+    </div>
+
+    <div class="sub">
+      <h3>Magnetic Feminine Energy</h3>
+      <p>Magnetic energy is not about being louder or more performative. It's about being fully PRESENT and genuinely interested. People feel magnetic around you when they feel seen and heard.</p>
+      <ul>
+        <li><strong>Listen actively:</strong> Don't plan your next sentence while someone talks. Actually listen. This is rare and deeply attractive.</li>
+        <li><strong>Speak less, say more:</strong> Quality over quantity in conversation. A well-placed thoughtful comment > 20 minutes of nervous talking</li>
+        <li><strong>Warm but unbothered:</strong> Be genuinely kind, but don't need approval. This combination is irresistible.</li>
+        <li><strong>Smile slowly:</strong> A smile that grows gradually feels genuine and warm. An immediate too-wide smile reads as performative.</li>
+        <li><strong>Take up space:</strong> Don't minimize yourself physically. Sit fully in your chair. Stand without hunching. You deserve to take up space.</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <h3>Elegant Body Language</h3>
+      <ul>
+        <li>Slow, deliberate movements — elegance is never rushed</li>
+        <li>Keep hands still during conversation (no fidgeting)</li>
+        <li>Nod slowly and meaningfully instead of rapid head-bobbing</li>
+        <li>When sitting: back straight, legs together or ankles crossed, hands in lap or on table</li>
+        <li>When walking: eyes forward, chin level, soft but purposeful stride</li>
+        <li>When laughing: genuine, not performance. A real laugh is always more beautiful than a calculated one.</li>
+      </ul>
+    </div>
+
+    <div class="tip-box tip-sage">
+      <strong>Social Awkwardness Fix:</strong> Awkwardness comes from being focused on yourself — how you look, how you sound, whether they like you. The cure is to redirect focus outward. Ask one genuine question about the other person and actually listen to the answer. You can't be awkward when you're curious.
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- ACADEMICS -->
+<!-- ═══════════════════════════════════════ -->
+<div class="section-card" id="academics">
+  <div class="section-header">
+    <div class="section-emoji">📚</div>
+    <div class="section-title-block">
+      <h2>Academic & Intelligence Glow-Up</h2>
+      <p>Focus · Memory · Study Discipline · Mental Sharpness</p>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <div class="sub">
+      <h3>Study System</h3>
+      <ol>
+        <li><strong>Pomodoro Technique:</strong> 45 min focused study → 10 min break. Phone in another room. No exceptions. Your brain consolidates memory during rest, not during study.</li>
+        <li><strong>Active recall:</strong> Don't re-read. Read once, close the book, write/say everything you remember. This is 2–3x more effective than re-reading.</li>
+        <li><strong>Spaced repetition:</strong> Review material after 1 day, 3 days, 1 week, 1 month. Apps like Anki automate this.</li>
+        <li><strong>Teach to learn:</strong> Explain what you studied to an imaginary student or in your journal. If you can teach it clearly, you know it.</li>
+        <li><strong>Study environment:</strong> Same desk, same time, same setup every day. Consistency conditions your brain to enter focus mode automatically.</li>
+      </ol>
+    </div>
+
+    <div class="sub">
+      <h3>Brain-Boosting Habits</h3>
+      <ul>
+        <li><strong>Sleep:</strong> Memory consolidation happens during sleep. Studying then sleeping beats studying twice with no sleep.</li>
+        <li><strong>Exercise:</strong> 20–30 min of movement increases BDNF (brain growth factor) — studies show it improves focus and memory for hours after</li>
+        <li><strong>Reading daily:</strong> 20 min of non-social-media reading builds vocabulary, focus span, and critical thinking</li>
+        <li><strong>Brain nutrition:</strong> Omega-3 (walnuts, flaxseeds), dark chocolate, blueberries, turmeric, eggs — all proven to support cognitive function</li>
+        <li><strong>Hydration:</strong> Even 1–2% dehydration measurably reduces focus and memory</li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- DAILY ROUTINES -->
+<!-- ═══════════════════════════════════════ -->
+<div class="section-card" id="routines">
+  <div class="section-header">
+    <div class="section-emoji">🌅</div>
+    <div class="section-title-block">
+      <h2>Complete Daily Routines</h2>
+      <p>Morning · School Day · Weekend · Night</p>
+    </div>
+  </div>
+  <div class="section-body">
+
+    <div class="sub">
+      <h3>Morning Routine (60–75 min)</h3>
+      <div class="routine-grid">
+        <div class="routine-box">
+          <div class="rb-title">6:30 AM — Wake Up</div>
+          <ul>
+            <li>No phone for first 60 min</li>
+            <li>Open curtains (light resets circadian)</li>
+            <li>Drink 500ml water immediately</li>
+            <li>Make bed</li>
+          </ul>
+        </div>
+        <div class="routine-box">
+          <div class="rb-title">6:40 AM — Move</div>
+          <ul>
+            <li>10 min stretching or yoga</li>
+            <li>Or workout (if morning workout person)</li>
+            <li>OR 10 min walk outside</li>
+          </ul>
+        </div>
+        <div class="routine-box">
+          <div class="rb-title">7:00 AM — Glow</div>
+          <ul>
+            <li>Skincare routine (5 min)</li>
+            <li>Brush teeth + oil pull</li>
+            <li>Hair care if wash day</li>
+            <li>Get dressed intentionally</li>
+          </ul>
+        </div>
+        <div class="routine-box">
+          <div class="rb-title">7:20 AM — Fuel & Focus</div>
+          <ul>
+            <li>Nutritious breakfast</li>
+            <li>Review today's goals (1 min)</li>
+            <li>One affirmation aloud</li>
+            <li>Mirror check: posture & confidence</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="sub">
+      <h3>School/College Day Routine</h3>
+      <ul>
+        <li><strong>Before first class:</strong> Review notes from yesterday (5 min) — spaced repetition in action</li>
+        <li><strong>During class:</strong> Sit front or middle, posture upright, make eye contact with lecturer. Take handwritten notes — pen and paper improve retention vs laptop</li>
+        <li><strong>Lunch break:</strong> Eat a real meal, go outside for 10 min, move your body, limit phone to 15 min</li>
+        <li><strong>After class:</strong> Review notes within 1 hour — this is when most forgetting happens</li>
+        <li><strong>Study session:</strong> Pomodoro blocks, phone away, specific subjects only</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <h3>Weekend Routine</h3>
+      <ul>
+        <li><strong>Morning (same wake time!):</strong> Keep within 30 min of weekday wake time — sleeping in too long resets your circadian rhythm</li>
+        <li><strong>Morning:</strong> Workout + longer skincare/hair routine</li>
+        <li><strong>Afternoon:</strong> One productive block (2–3 hours), one hobby block, one social/fun time</li>
+        <li><strong>Sunday prep:</strong> Plan week, organize room, meal prep if possible, set goals for Monday</li>
+        <li><strong>One joy activity:</strong> Something purely for you — music, art, a walk, your favorite show. Rest matters.</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <h3>Night Routine (10:00 – 11:00 PM)</h3>
+      <div class="routine-grid">
+        <div class="routine-box">
+          <div class="rb-title">10:00 PM — Wind Down</div>
+          <ul>
+            <li>Phone away / on grayscale</li>
+            <li>Dim lights</li>
+            <li>Tidy desk for tomorrow</li>
+            <li>Set out clothes + bag</li>
+          </ul>
+        </div>
+        <div class="routine-box">
+          <div class="rb-title">10:15 PM — Self-Care</div>
+          <ul>
+            <li>Skincare night routine</li>
+            <li>Teeth brushing + floss</li>
+            <li>Hair oiling if needed</li>
+            <li>Hair in loose braid/bun</li>
+          </ul>
+        </div>
+        <div class="routine-box">
+          <div class="rb-title">10:35 PM — Mind</div>
+          <ul>
+            <li>Journal (3 wins, 1 thing tomorrow)</li>
+            <li>Read 15–20 min (not screen)</li>
+            <li>Box breathing if anxious</li>
+            <li>Gratitude (3 things)</li>
+          </ul>
+        </div>
+        <div class="routine-box">
+          <div class="rb-title">11:00 PM — Sleep</div>
+          <ul>
+            <li>Silk pillowcase</li>
+            <li>Cool, dark room</li>
+            <li>Phone charging outside room</li>
+            <li>Target 7.5–8 hours</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- HIGH VALUE WOMAN -->
+<!-- ═══════════════════════════════════════ -->
+<div class="hv-section" id="highvalue">
+  <h2>The High-Value Woman</h2>
+  <h3>Self-Improvement Framework</h3>
+
+  <div class="hv-grid">
+    <div class="hv-card">
+      <div class="hv-icon">👑</div>
+      <h4>She Is Her Own Standard</h4>
+      <p>She doesn't chase validation — she builds things that make her feel proud of herself privately. Her self-worth isn't dependent on likes, comments, or attention.</p>
+    </div>
+    <div class="hv-card">
+      <div class="hv-icon">🌿</div>
+      <h4>She Has Inner Life</h4>
+      <p>She reads, thinks, creates, and has opinions. She's interesting because she's genuinely interested — in ideas, art, people, her own growth.</p>
+    </div>
+    <div class="hv-card">
+      <div class="hv-icon">🪷</div>
+      <h4>She Moves with Intention</h4>
+      <p>Slow, deliberate, graceful. She's not in a rush. She doesn't react impulsively. She responds thoughtfully. This is where elegance lives.</p>
+    </div>
+    <div class="hv-card">
+      <div class="hv-icon">⚡</div>
+      <h4>She Keeps Her Word</h4>
+      <p>Especially to herself. Every promise you make and keep to yourself builds unshakeable self-respect. Start with small promises. Keep them all.</p>
+    </div>
+    <div class="hv-card">
+      <div class="hv-icon">🔥</div>
+      <h4>She Has Standards</h4>
+      <p>She knows what she will and won't accept — in friendships, relationships, environments. She doesn't lower her standards for comfort or fear of rejection.</p>
+    </div>
+    <div class="hv-card">
+      <div class="hv-icon">💎</div>
+      <h4>She Invests in Herself</h4>
+      <p>Her health, her education, her skills, her environment. She understands that she IS her most valuable asset, and she treats herself accordingly.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- 75-DAY CHALLENGE -->
+<!-- ═══════════════════════════════════════ -->
+<div class="challenge-section" id="challenge">
+  <h2>The 75-Day Glow-Up Challenge</h2>
+  <p>Your complete transformation happens in focused phases. Each week has a theme. Rules: Miss a day? Start over from day 1. Consistency is the entire point.</p>
+
+  <div class="week-grid">
+    <div class="week-box">
+      <div class="wk-label">Days 1–10</div>
+      <div class="wk-title">Foundation Reset</div>
+      <ul>
+        <li>Establish skincare routine</li>
+        <li>Start hair oiling daily</li>
+        <li>Make bed every single day</li>
+        <li>No phone in morning</li>
+        <li>Sleep before 11:30 PM</li>
+      </ul>
+    </div>
+    <div class="week-box">
+      <div class="wk-label">Days 11–20</div>
+      <div class="wk-title">Body Activation</div>
+      <ul>
+        <li>Workout 4x/week starts</li>
+        <li>8,000 steps daily</li>
+        <li>2.5L water/day</li>
+        <li>Add protein to every meal</li>
+        <li>Posture check every 2 hrs</li>
+      </ul>
+    </div>
+    <div class="week-box">
+      <div class="wk-label">Days 21–35</div>
+      <div class="wk-title">Mind Rewire</div>
+      <ul>
+        <li>Journaling nightly starts</li>
+        <li>Reduce screen time 30%</li>
+        <li>Set first boundary</li>
+        <li>3 wins journal daily</li>
+        <li>10 min meditation starts</li>
+      </ul>
+    </div>
+    <div class="week-box">
+      <div class="wk-label">Days 36–50</div>
+      <div class="wk-title">Social Expansion</div>
+      <ul>
+        <li>1 social challenge/week</li>
+        <li>Eye contact practice daily</li>
+        <li>Voice recording exercise</li>
+        <li>Dress with intention daily</li>
+        <li>Learn 1 new conversation skill</li>
+      </ul>
+    </div>
+    <div class="week-box">
+      <div class="wk-label">Days 51–65</div>
+      <div class="wk-title">Academic Sprint</div>
+      <ul>
+        <li>Pomodoro study starts</li>
+        <li>Active recall only</li>
+        <li>Daily reading (20 min)</li>
+        <li>Weekly study plan</li>
+        <li>Phone banned from study</li>
+      </ul>
+    </div>
+    <div class="week-box">
+      <div class="wk-label">Days 66–75</div>
+      <div class="wk-title">Integration & Review</div>
+      <ul>
+        <li>Review all progress</li>
+        <li>Document transformation</li>
+        <li>Set next 90-day goals</li>
+        <li>All habits running together</li>
+        <li>Celebrate your growth</li>
+      </ul>
+    </div>
+  </div>
+
+  <div style="margin-top:28px;padding:20px;background:rgba(255,255,255,0.06);border-radius:14px;border:1px solid rgba(201,132,122,0.3);">
+    <p style="color:var(--blush);font-family:'Cormorant Garamond',serif;font-size:20px;margin-bottom:8px;">Daily Non-Negotiables (all 75 days)</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px;">
+      <p style="color:rgba(255,255,255,0.7);font-size:13px;margin:0;">☑ Skincare AM + PM</p>
+      <p style="color:rgba(255,255,255,0.7);font-size:13px;margin:0;">☑ 2.5L water</p>
+      <p style="color:rgba(255,255,255,0.7);font-size:13px;margin:0;">☑ Workout or 8k steps</p>
+      <p style="color:rgba(255,255,255,0.7);font-size:13px;margin:0;">☑ No phone in AM</p>
+      <p style="color:rgba(255,255,255,0.7);font-size:13px;margin:0;">☑ Journal 3 wins</p>
+      <p style="color:rgba(255,255,255,0.7);font-size:13px;margin:0;">☑ Sleep before 11:30 PM</p>
+      <p style="color:rgba(255,255,255,0.7);font-size:13px;margin:0;">☑ Posture checks</p>
+      <p style="color:rgba(255,255,255,0.7);font-size:13px;margin:0;">☑ One affirmation aloud</p>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- PRINTABLE CHECKLIST -->
+<!-- ═══════════════════════════════════════ -->
+<div class="checklist-section" id="checklist">
+  <h2>Daily Glow-Up Checklist</h2>
+  <p>Tick off your habits every day. Consistency creates transformation.</p>
+
+  <div class="cl-group">
+    <h3>🌅 Morning</h3>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>Wake up on time — no snooze</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>No phone for first 60 minutes</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>Make the bed</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>Drink 500ml water</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>10 min stretch or movement</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>AM skincare (cleanse, niacinamide, moisturizer, SPF)</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>Hair care (oil/style)</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>Dress intentionally</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>Say one affirmation aloud</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>Nutritious breakfast</label></div>
+  </div>
+
+  <div class="cl-group">
+    <h3>☀️ Day</h3>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>8,000 steps minimum</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>2.5 litres of water</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>Workout (4x per week)</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>Study session with phone away (Pomodoro)</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>Posture check (every 2 hours)</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>Read 20 minutes (non-screen)</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>One social challenge or kind interaction</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>Nutritious lunch & dinner</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>Screen time within limit</label></div>
+  </div>
+
+  <div class="cl-group">
+    <h3>🌙 Night</h3>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>PM skincare (cleanse, treatment, moisturize)</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>Brush + floss + oil pull</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>Journal: 3 wins + 1 plan for tomorrow</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>Room tidy (5 min reset)</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>Set out tomorrow's things</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>Phone charging outside room</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>Asleep by 11:00–11:30 PM</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>Gratitude (3 things)</label></div>
+  </div>
+
+  <div class="cl-group">
+    <h3>📅 Weekly</h3>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>Hair deep conditioning treatment</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>Exfoliate skin</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>Change pillowcase</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>20-min room deep clean</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>Set goals for next week</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>4-hour phone-free window</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>Review glow-up progress</label></div>
+    <div class="cl-item"><input type="checkbox" class="cl-check"><label>One thing just for joy</label></div>
+  </div>
+
+  <div class="tip-box tip-gold" style="margin-top:20px;">
+    <strong>Remember:</strong> You don't need to be perfect. You need to be consistent. A 70% consistent glow-up is infinitely more powerful than a 100% perfect glow-up that lasts 3 days. Progress, not perfection.
+  </div>
+
+</div>
+
+<div class="divider">~ Begin. The best time was yesterday. The second best time is now. ~</div>
+
+</main>
+
+</body>
+</html>
